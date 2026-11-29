@@ -1,62 +1,135 @@
-# Step 1 - My App Idea
+# Step 1 – My App Idea
 
-## Working title
+## Working Title
 
-SwapSet
+**RACKMAP**
 
-Tagline: Don't wait. Swap your set.
+Tagline: Find your kind of vintage.
 
-## The idea in one sentence
+## The Idea in One Sentence
 
-SwapSet helps gym-goers find suitable alternative exercises when their planned gym equipment is occupied.
+RackMap helps vintage and second-hand shoppers in Budapest find physical stores that match their preferred clothing categories, styles, and budgets through an interactive map.
 
-## Who it is for
+## Who It Is For
 
-- User group: People aged 18-30 who regularly go to the gym.
-- Where I can find five of them: My gym, friends who work out, and university students who regularly train.
-- Their device and situation: An Android smartphone used during a workout, especially when the gym is busy.
+**User Group:**
 
-## The problem (my hypothesis)
+Young adults aged 18–30 who enjoy shopping for vintage and second-hand clothing in Budapest.
 
-I believe that people who regularly go to the gym sometimes struggle to continue their workouts when equipment is occupied.
+The application particularly focuses on people who are looking for specific clothing items rather than browsing second-hand stores without a particular goal.
 
-They may have to wait for a machine or skip an exercise because they are not sure which alternative exercises they can perform.
+**Where I Can Find Five of Them:**
 
-I will know if this is a real problem by interviewing gym users and asking them how they deal with occupied equipment.
+- University students who regularly shop for second-hand clothing.
+- Friends who visit vintage stores in Budapest.
+- Students interested in fashion, streetwear, and sustainable shopping.
+- People who use Vinted or visit physical second-hand stores.
 
-I want to find out whether they usually wait, skip exercises, or look for alternatives.
+**Their Device and Situation:**
 
-## Platform and why
+Users will primarily access RackMap on their smartphones.
 
-Android mobile application.
+They might use the application at home while planning a shopping trip or while walking around Budapest looking for particular clothing items.
 
-I chose a mobile platform because people usually have their phones with them at the gym.
+The interface should be quick and convenient to use on the go.
 
-The application should be quick and easy to use between sets.
+## The Problem (My Hypothesis)
 
-I will also ask potential users about their device preferences during the research stage.
+I believe that people who shop for vintage and second-hand clothing sometimes struggle to find physical stores that match their specific shopping preferences.
 
-## Main task
+Although Google Maps and online guides help users locate vintage stores, it may be difficult to identify which stores usually sell particular clothing categories and whether their prices fit a certain budget.
 
-Help users find an alternative exercise when their planned equipment is unavailable.
+For example, someone looking for a vintage leather jacket under 25,000 HUF might have to visit several websites, browse Instagram accounts, or physically visit multiple stores before finding a suitable option.
 
-## How the application works
+I believe that organizing clothing categories, style information, and available price observations within a map-based interface could make this process easier.
 
-1. The user opens SwapSet.
-2. The user searches for their planned exercise.
-3. The user selects the equipment currently available.
-4. The application displays possible alternative exercises.
-5. The user selects an alternative and views its details.
-6. The user confirms the replacement exercise.
+**How I Will Test This Hypothesis:**
 
-## Out of scope: what my app will NOT do
+I plan to interview 3–5 people who shop at vintage and second-hand stores.
 
-1. Track gym equipment availability in real time.
-2. Create complete workout programs or track workout progress.
-3. Include social media features, messaging, or gym bookings.
+I want to understand:
 
-## AI use in this step
+- How they currently discover vintage stores.
+- Whether they search for specific clothing items.
+- How they estimate prices before visiting a store.
+- Whether they have visited stores that did not match their expectations.
+- What information they consider important when choosing a store.
 
-ChatGPT helped me develop and organize the initial idea, problem hypothesis, and application structure.
+I will also observe how at least one participant searches for a vintage store using existing tools.
 
-I selected SwapSet as my project concept. The problem hypothesis will be investigated through interviews with real gym users.
+The research will help determine whether this problem is significant enough to justify the application.
+
+## Platform and Why
+
+**Platform: Android Mobile Application**
+
+I chose a mobile platform because the main task involves finding physical locations.
+
+Users should be able to explore stores on a map, apply filters, and access directions while moving around Budapest.
+
+The interface will be designed primarily for smartphone use.
+
+## Main User Task
+
+Find a physical vintage or second-hand clothing store that matches a selected product category and budget.
+
+## Proposed Solution
+
+RackMap provides an interactive map of vintage and second-hand stores in Budapest.
+
+Users can narrow down their search using filters based on:
+
+- Product category
+- Material
+- Style
+- Price range
+- Distance
+
+Instead of showing only general store price levels, RackMap aims to provide category-specific price information when reliable observations are available.
+
+For example, the typical observed price of jackets may be different from the typical observed price of shirts in the same store.
+
+When users select a store, they can view its location, commonly sold product categories, available price information, and supporting sources.
+
+The application will distinguish previously observed products from confirmed current availability.
+
+## Initial User Journey
+
+1. The user opens RackMap and sees a map of Budapest with vintage store locations.
+2. The user opens the filter menu.
+3. The user selects a product category, such as jackets or boots.
+4. The user selects a material or style and sets a maximum budget.
+5. The map updates to display relevant store candidates.
+6. The user selects a store and views its details.
+7. The user reviews the available price information and chooses a store to visit.
+8. The user opens directions to the selected store.
+
+## Initial Project Scope
+
+The first prototype will focus on a limited selection of vintage and second-hand stores in central Budapest, primarily Districts V, VI, and VII.
+
+This smaller geographical scope will make it easier to collect reliable information and create a realistic prototype.
+
+## Out of Scope: What My App Will NOT Do
+
+1. **Real-time inventory tracking:** RackMap will not guarantee that a specific product is currently available in a store.
+
+2. **Online shopping:** Users will not purchase clothing or complete payments through the application.
+
+3. **Product reservations:** RackMap will not allow users to reserve individual clothing items.
+
+## Why I Changed My Original Concept
+
+My initial idea was SwapSet, an application that suggested alternative gym exercises when equipment was occupied.
+
+After receiving feedback from my instructor, I realized that the problem was too general and that similar features already existed in fitness applications.
+
+I decided to explore a different area and focus on a more specific shopping experience.
+
+RackMap aims to investigate whether people can easily identify suitable physical vintage stores based on the clothing they want and the amount they are willing to spend.
+
+## AI Use in This Step
+
+I used ChatGPT to brainstorm application concepts, organize the initial problem hypothesis, and structure the project documentation.
+
+I selected RackMap as my revised concept and will develop the research and interface design based on real user feedback.

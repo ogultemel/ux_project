@@ -1,144 +1,245 @@
-# Step 1 - Ten References
+# Step 1 – Ten References
 
-## A. Competitors
+## Introduction
 
-### 1. StrengthLog
+These references were selected to explore how existing platforms help users discover physical stores, filter search results, and evaluate locations.
 
-Link: https://help.strengthlog.com/help-article/similar-exercises/
+The research is divided into three categories:
 
-Screenshot: img/ref-01.png (to be added)
+- 4 competitors and existing solutions
+- 3 interaction design patterns
+- 3 visual references
 
-What it does:
-StrengthLog offers similar exercise suggestions.
+The purpose is to understand which existing solutions could inform the design of RackMap.
 
-What I take from it:
-A simple way to replace an exercise without changing the entire workout.
+**Research status:** Initial reference collection. Screenshots and detailed personal evaluations are still in progress.
 
-What I would avoid:
-Making the replacement process too complicated.
+---
 
-### 2. Fitbod
+# A. Competitors
 
-Link: https://help.fitbod.me/hc/en-us/articles/360006335593-Editing-Workouts-in-Fitbod
+## 1. Google Maps
 
-Screenshot: img/ref-02.png (to be added)
+**Website:** https://www.google.com/maps/
 
-What it does:
-Fitbod allows users to replace exercises and adjust available equipment.
+**Screenshot:** img/ref-01.png (to be added)
 
-What I take from it:
-Equipment selection can help users find more suitable alternatives.
+### What It Does for My User
 
-What I would avoid:
-Too many settings when the user only needs a quick replacement.
+Google Maps allows users to search for vintage and second-hand stores based on location.
 
-### 3. JEFIT
+Users can explore stores on a map, read reviews, view photographs, check opening hours, and get directions.
 
-Link: https://www.je.fit/
+### What I Take From It
 
-Screenshot: img/ref-03.png (to be added)
+The interactive map, location markers, and store information cards provide a familiar way to explore physical locations.
 
-What it does:
-JEFIT provides an exercise library with different exercise categories.
+### What I Would Avoid
 
-What I take from it:
-Organizing exercises by muscle group and equipment.
+RackMap should not rely only on general business information.
 
-What I would avoid:
-Showing too much information on one screen.
+I want to investigate whether users need more specific information about clothing categories and prices before choosing a vintage store.
 
-### 4. Hevy
+---
 
-Link: https://www.hevyapp.com/
+## 2. Thrift Map
 
-Screenshot: img/ref-04.png (to be added)
+**Website:** https://play.google.com/store/apps/details?id=com.hugosoftware.thriftmap
 
-What it does:
-Hevy provides exercise searching and workout management features.
+**Screenshot:** img/ref-02.png (to be added)
 
-What I take from it:
-Clear exercise names and an organized exercise library.
+### What It Does for My User
 
-What I would avoid:
-Unnecessary workout statistics during the exercise replacement process.
+Thrift Map is designed to help people discover thrift and second-hand shopping locations.
 
-## B. Design Patterns
+It is a relevant competitor because it focuses on second-hand store discovery rather than general business search.
 
-### 5. Airbnb - Filters
+### What I Take From It
 
-Link: https://www.airbnb.com/
+A dedicated second-hand shopping map could help users explore stores without unrelated businesses appearing in their results.
 
-Screenshot: img/ref-05.png (to be added)
+### What I Would Avoid
 
-The pattern:
-Filtering search results based on selected preferences.
+I want RackMap to place more emphasis on the specific clothing category a user is looking for and the price information available for that category.
 
-Why it fits my app:
-SwapSet users need to filter alternative exercises based on available equipment.
+The competitor's actual filtering options and geographical coverage still need to be tested.
 
-### 6. Spotify - Search
+---
 
-Link: https://open.spotify.com/
+## 3. Thrifting Global
 
-Screenshot: img/ref-06.png (to be added)
+**Website:** https://www.thriftingglobalapp.com/thrift-stores/hungary/budapest
 
-The pattern:
-A simple search interface with organized results.
+**Screenshot:** img/ref-03.png (to be added)
 
-Why it fits my app:
-Users should be able to find their planned exercise quickly.
+### What It Does for My User
 
-### 7. Google Maps - Details Page
+Thrifting Global provides a location-based directory of second-hand businesses.
 
-Link: https://maps.google.com/
+It offers a useful example of how stores can be organized geographically.
 
-Screenshot: img/ref-07.png (to be added)
+Its Budapest directory includes different second-hand business types, so it is important to distinguish general second-hand shopping from vintage fashion.
 
-The pattern:
-Selecting an item from a list and opening a detailed information page.
+### What I Take From It
 
-Why it fits my app:
-Users can open an exercise and see more information before selecting it.
+The geographical organization and dedicated store directory are relevant to RackMap's map-based discovery experience.
 
-## C. Visual References
+### What I Would Avoid
 
-### 8. Nike Training Club
+RackMap should clearly distinguish clothing stores from antique stores, pawn shops, and other unrelated businesses.
 
-Link: https://www.nike.com/ntc-app
+The initial prototype will focus specifically on physical vintage and second-hand fashion stores.
 
-Screenshot: img/ref-08.png (to be added)
+---
 
-What fits my users:
-Strong typography, athletic photography, and a modern fitness aesthetic.
+## 4. Time Out Budapest – Vintage Shopping Guide
 
-### 9. Strong App
+**Website:** https://www.timeout.com/budapest/shopping/best-vintage-shops-in-budapest
 
-Link: https://www.strong.app/
+**Screenshot:** img/ref-04.png (to be added)
 
-Screenshot: img/ref-09.png (to be added)
+### What It Does for My User
 
-What fits my users:
-A clean interface with clear buttons and simple navigation.
+Time Out provides editorial recommendations for vintage and second-hand shopping locations in Budapest.
 
-### 10. MuscleWiki
+The guide helps readers discover stores and understand what makes different locations interesting.
 
-Link: https://musclewiki.com/
+### What I Take From It
 
-Screenshot: img/ref-10.png (to be added)
+Detailed descriptions and store recommendations can help users understand a store's identity and shopping atmosphere.
 
-What fits my users:
-Visual exercise information and recognizable muscle group categories.
+### What I Would Avoid
 
-## Research Notes
+For users looking for a particular clothing item, I want to explore whether a filterable map is more convenient than reading through a long list of store descriptions.
 
-These references are the starting point for my design research.
+---
 
-I will study the actual interfaces and collect screenshots before Session 2.
+# B. Design Patterns
 
-I will use the references to understand how other applications organize exercises, filters, and navigation.
 
-The problem hypothesis will be tested through user interviews.
+## 5. Google Maps – Map Pins and Place Preview
+
+**Website:** https://www.google.com/maps/
+
+**Screenshot:** img/ref-06.png (to be added)
+
+### The Pattern
+
+Users can select a location marker and open information about a particular place.
+
+### Why It Fits My App
+
+RackMap will use a similar interaction.
+
+When users tap a vintage store marker, a small store preview should appear without completely removing the map.
+
+This allows users to explore stores while maintaining their geographical context.
+
+---
+
+## 6. Booking.com – Map and Search Results
+
+**Website:** https://www.booking.com/
+
+**Screenshot:** img/ref-07.png (to be added)
+
+### The Pattern
+
+Booking.com provides location-based accommodation search with filtering and map exploration.
+
+### Why It Fits My App
+
+I want to investigate how users move between a map and detailed search results.
+
+RackMap should allow users to understand which stores match their selected filters without losing their current map position.
+
+The relationship between filtered results and map markers should remain clear.
+
+---
+
+# C. Visual References
+
+## 7. COS – Minimal Fashion Interface
+
+**Website:** https://www.cos.com/en-eu/about-us
+
+**Screenshot:** img/ref-08.png (to be added)
+
+### What Fits My Users
+
+COS provides inspiration for a minimal and contemporary fashion-oriented visual direction.
+
+I am interested in its typography, whitespace, and use of fashion photography.
+
+These elements could help RackMap feel more like a curated fashion platform than a traditional business directory.
+
+---
+
+## 8. Szputnyik Shop – Budapest Vintage Identity
+
+**Website:** https://szputnyikshop.hu/
+
+**Screenshot:** img/ref-09.png (to be added)
+
+### What Fits My Users
+
+Szputnyik Shop is a Budapest-based vintage and contemporary fashion retailer.
+
+Its visual identity and product photography provide inspiration for presenting vintage clothing in a local context.
+
+I want RackMap to communicate the character of Budapest's vintage shopping culture while keeping the interface easy to navigate.
+
+---
+
+## 9. Are.na – Visual Organization
+
+**Website:** https://www.are.na/
+
+**Screenshot:** img/ref-10.png (to be added)
+
+### What Fits My Users
+
+Are.na provides inspiration for organizing visual content through simple layouts and clear content groupings.
+
+I am interested in using a similarly restrained visual approach for RackMap's store information and category cards.
+
+The goal is to create an interface that is visually interesting without making the map or filtering system difficult to use.
+
+---
+
+# Initial Design Direction
+
+Based on these references, I want RackMap to combine three design ideas:
+
+**1. Map-Based Discovery**
+
+A familiar interactive map that allows users to understand store locations quickly.
+
+**2. Category-Specific Filtering**
+
+Filters that focus on what users want to buy rather than only on general store characteristics.
+
+**3. Fashion-Oriented Visual Design**
+
+A minimal interface using strong typography, carefully selected imagery, and clear information hierarchy.
+
+The next research stage will examine whether these design decisions address real user needs.
+
+---
+
+# Next Steps
+
+- Capture ten screenshots from the actual sources.
+- Examine the competitors' interfaces in more detail.
+- Compare how users search for a particular clothing category.
+- Investigate the availability and reliability of price information.
+- Identify useful design patterns.
+- Update the initial evaluations based on direct observation.
 
 ## AI Use
 
-ChatGPT helped suggest possible reference sources and organize the initial notes. I will check the sources and collect screenshots from the actual applications.
+ChatGPT helped identify possible competitor platforms, interaction patterns, and visual references.
+
+The reference selection and initial descriptions were used as a starting point for the research.
+
+Screenshots, personal observations, and final design decisions will be reviewed and completed during the project.
